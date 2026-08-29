@@ -83,8 +83,8 @@ stock-watchlist/
 
 ### 1. Clone & Install
 ```bash
-git clone <your-repo-url>
-cd stock-watchlist
+git clone https://github.com/m-mahmoud-dev/Stock-Watchlist.git
+cd Stock-Watchlist
 npm run install:all
 ```
 
