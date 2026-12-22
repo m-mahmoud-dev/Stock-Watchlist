@@ -4,7 +4,7 @@ const FINNHUB_BASE = 'https://finnhub.io/api/v1';
 const API_KEY = process.env.STOCK_API_KEY;
 
 if (!API_KEY || API_KEY === 'your_api_key_here') {
-  console.warn('⚠ STOCK_API_KEY not set in server/.env - using mock data');
+  console.warn('⚠ STOCK_API_KEY not set in server/.env - stock requests will fail');
 }
 
 async function finnhubRequest(endpoint, params = {}) {

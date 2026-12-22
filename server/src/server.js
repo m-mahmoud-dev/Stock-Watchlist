@@ -1,11 +1,10 @@
+// Must stay first: modules imported below read process.env while they load.
+import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
-import dotenv from 'dotenv';
 import mongoose from 'mongoose';
 import watchlistRoutes from './routes/watchlist.js';
 import stocksRoutes from './routes/stocks.js';
-
-dotenv.config();
 
 const app = express();
 
